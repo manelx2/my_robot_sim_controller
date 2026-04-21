@@ -1,0 +1,51 @@
+imu_joint_bridge:
+  ros__parameters:
+    # --- Controller Setup ---
+    controller_ns: /my_robot_sim
+    controller_name: robot_effort_pid_controller
+    controller_manager: /my_robot_sim/controller_manager
+    joint_states_topic: /my_robot_sim/joint_states
+    
+    # --- Joint Configuration ---
+    target_joint: ankle_joint
+    command_duration: 0.12
+    update_rate: 100.0
+    activate_on_startup: true
+    switch_timeout: 1.0
+
+    # --- IMU Input Setup ---
+  
+    input_mode: multi_joint_topics
+    joint_angle_in_degrees: true
+    target_joints:
+      - right_ankle 
+    joint_angle_topics:
+      - /right_ankle_angle
+    signs:
+      # joint is expected to follow the same flexion-positive robot convention after sign flip.
+      - 1.0
+    scales:
+      # Optional: Compress human joint range deg into H3 usable range. scale = [human_joint] / [robot_joint]
+      - 1.0
+    offset_rads:
+      - 0.0
+    min_position_rads:
+      - -0.52
+    max_position_rads:
+      - 0.52
+
+    # Legacy single-joint / raw-IMU parameters kept only for fallback modes:
+    # - input_mode: imu_axis
+    # - input_mode: joint_angle_topic
+    # They are ignored when input_mode = multi_joint_topics.
+    imu_topic: /xsens_imu_data
+    imu_id: "00B4F0A0"
+    source_axis: pitch
+    target_joint: right_ankle
+    sign: 1.0
+    scale: 1.0
+    offset_rad: 0.0
+    use_relative_to_startup: true
+    min_position_rad: -0.52
+    max_position_rad: 0.52
+    low_pass_alpha: 0.15
