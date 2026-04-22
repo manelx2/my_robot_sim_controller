@@ -23,4 +23,10 @@ setup(
     maintainer_email='you@example.com',
     description='My robot sim controller',
     license='TODO',
+    tests_require=['pytest'],
+    entry_points={
+        'console_scripts': [
+            'imu_bridge_node = my_robot_sim_controller.imu_joint_bridge:main'
+        ],
+    },
 )

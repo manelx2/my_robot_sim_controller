@@ -1,0 +1,25 @@
+[0.384s] Invoking command in '/home/manel/ROS2_ws/src/my_robot_sim_controller': PYTHONPATH=/home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/my_robot_sim_controller build --build-base /home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller/build install --record /home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller/install.log --single-version-externally-managed install_data
+[0.522s] running egg_info
+[0.522s] writing build/my_robot_sim_controller/my_robot_sim_controller.egg-info/PKG-INFO
+[0.522s] writing dependency_links to build/my_robot_sim_controller/my_robot_sim_controller.egg-info/dependency_links.txt
+[0.523s] writing entry points to build/my_robot_sim_controller/my_robot_sim_controller.egg-info/entry_points.txt
+[0.523s] writing requirements to build/my_robot_sim_controller/my_robot_sim_controller.egg-info/requires.txt
+[0.523s] writing top-level names to build/my_robot_sim_controller/my_robot_sim_controller.egg-info/top_level.txt
+[0.524s] reading manifest file 'build/my_robot_sim_controller/my_robot_sim_controller.egg-info/SOURCES.txt'
+[0.524s] writing manifest file 'build/my_robot_sim_controller/my_robot_sim_controller.egg-info/SOURCES.txt'
+[0.525s] running build
+[0.525s] running build_py
+[0.525s] copying my_robot_sim_controller/imu_joint_bridge.py -> /home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller/build/lib/my_robot_sim_controller
+[0.525s] running install
+[0.525s] running install_lib
+[0.526s] copying /home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller/build/lib/my_robot_sim_controller/imu_joint_bridge.py -> /home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller/lib/python3.10/site-packages/my_robot_sim_controller
+[0.526s] byte-compiling /home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller/lib/python3.10/site-packages/my_robot_sim_controller/imu_joint_bridge.py to imu_joint_bridge.cpython-310.pyc
+[0.528s] running install_data
+[0.528s] copying config/imu_bridge_params.yaml -> /home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller/share/my_robot_sim_controller/config
+[0.528s] running install_egg_info
+[0.530s] removing '/home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller/lib/python3.10/site-packages/my_robot_sim_controller-0.0.0-py3.10.egg-info' (and everything under it)
+[0.530s] Copying build/my_robot_sim_controller/my_robot_sim_controller.egg-info to /home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller/lib/python3.10/site-packages/my_robot_sim_controller-0.0.0-py3.10.egg-info
+[0.530s] running install_scripts
+[0.544s] Installing imu_bridge_node script to /home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller/lib/my_robot_sim_controller
+[0.544s] writing list of installed files to '/home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller/install.log'
+[0.557s] Invoked command in '/home/manel/ROS2_ws/src/my_robot_sim_controller' returned '0': PYTHONPATH=/home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/my_robot_sim_controller build --build-base /home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller/build install --record /home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller/install.log --single-version-externally-managed install_data

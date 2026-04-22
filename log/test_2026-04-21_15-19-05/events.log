@@ -1,0 +1,5 @@
+[0.000000] (-) TimerEvent: {}
+[0.000168] (my_robot_sim_controller) JobQueued: {'identifier': 'my_robot_sim_controller', 'dependencies': OrderedDict([('my_robot_sim_controller', '/home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller')])}
+[0.000313] (my_robot_sim_controller) JobStarted: {'identifier': 'my_robot_sim_controller'}
+[0.010322] (my_robot_sim_controller) JobEnded: {'identifier': 'my_robot_sim_controller', 'rc': 1}
+[0.020713] (-) EventReactorShutdown: {}

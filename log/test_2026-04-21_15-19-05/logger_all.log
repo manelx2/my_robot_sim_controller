@@ -1,0 +1,51 @@
+[0.635s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'test', '--packages-select', 'my_robot_sim_controller']
+[0.635s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='test', build_base='build', install_base='install', merge_install=False, test_result_base=None, retest_until_fail=0, retest_until_pass=0, abort_on_error=False, return_code_on_test_failure=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['my_robot_sim_controller'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], ctest_args=None, python_testing=None, pytest_args=None, pytest_with_coverage=False, unittest_args=None, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x79a265e3c790>, verb_extension=<colcon_core.verb.test.TestVerb object at 0x79a265dff700>, main=<bound method TestVerb.main of <colcon_core.verb.test.TestVerb object at 0x79a265dff700>>)
+[0.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.984s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/manel/ROS2_ws/src/my_robot_sim_controller'
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.984s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.997s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_python' and name 'my_robot_sim_controller'
+[0.997s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.997s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.998s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.998s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.998s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.003s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sim_controller' test argument 'ctest_args' from command line to 'None'
+[1.004s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sim_controller' test argument 'python_testing' from command line to 'None'
+[1.004s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sim_controller' test argument 'pytest_args' from command line to 'None'
+[1.004s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sim_controller' test argument 'pytest_with_coverage' from command line to 'False'
+[1.004s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sim_controller' test argument 'unittest_args' from command line to 'None'
+[1.004s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sim_controller' test argument 'retest_until_pass' from command line to '0'
+[1.004s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sim_controller' test argument 'retest_until_fail' from command line to '0'
+[1.004s] DEBUG:colcon.colcon_core.verb.test:Testing package 'my_robot_sim_controller' with the following arguments: {'build_base': '/home/manel/ROS2_ws/src/my_robot_sim_controller/build/my_robot_sim_controller', 'ctest_args': None, 'install_base': '/home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller', 'path': '/home/manel/ROS2_ws/src/my_robot_sim_controller', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[1.004s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.004s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.005s] INFO:colcon.colcon_ros.task.ament_python.test:Testing ROS package in '/home/manel/ROS2_ws/src/my_robot_sim_controller' with build type'ament_python'
+[1.005s] INFO:colcon.colcon_core.task.python.test:Testing Python package in '/home/manel/ROS2_ws/src/my_robot_sim_controller'
+[1.010s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.010s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.010s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.014s] ERROR:colcon.colcon_core.task.python.test:Failed to find the following files:
+- /home/manel/ROS2_ws/src/my_robot_sim_controller/install/my_robot_sim_controller/share/my_robot_sim_controller/package.sh
+Check that the following packages have been built:
+- my_robot_sim_controller
+[1.025s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.025s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.025s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[1.025s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.036s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.036s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.036s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.093s] DEBUG:colcon.colcon_core.event_reactor:joined thread
